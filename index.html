@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votação Fiel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            border: 8px solid red; /* Sua cor padrão */
+        }
+
+        .container {
+            border: 1px solid #333;
+            padding: 35px;
+            background: #111;
+            border-radius: 10px;
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.2);
+            max-width: 450px;
+        }
+
+        .aviso {
+            font-size: 1rem;
+            color: #888;
+            text-transform: lowercase;
+            margin-bottom: 10px;
+        }
+
+        .frase-principal {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: #fff;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .destaque-vermelho {
+            color: red; /* Sua cor padrão */
+            display: block;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .botoes {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        button {
+            padding: 12px 30px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .btn-sim {
+            background-color: red; /* Sua cor padrão */
+            color: white;
+        }
+
+        .btn-nao {
+            background-color: #222;
+            color: #666;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <p class="aviso">todos estão de acordo?</p>
+        <h1 class="frase-principal">sandy protagonista</h1>
+        <span class="destaque-vermelho">VAI TOMAR NO CU</span>
+        
+        <div class="botoes">
+            <button class="btn-sim">SIM</button>
+            <button class="btn-nao">NÃO</button>
+        </div>
+    </div>
+
+</body>
+</html>
